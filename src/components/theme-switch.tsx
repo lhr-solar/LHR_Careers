@@ -49,8 +49,17 @@ export function ThemeSwitch() {
   return (
     <button type="button" className="theme-switch" role="switch" aria-label="Dark mode" aria-checked={dark} onClick={toggle}>
       <span className="theme-switch-icons" aria-hidden="true">
-        <span>☀</span>
-        <span>☾</span>
+        <span>
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24">
+            <path d="M20.5 13.5A8.5 8.5 0 1 1 10.5 3.5a6.5 6.5 0 0 0 10 10z" />
+          </svg>
+        </span>
       </span>
     </button>
   );
